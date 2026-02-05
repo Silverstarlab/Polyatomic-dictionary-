@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyatomicdb"
+version = "1.0.0"
+description = "Offline-first polyatomic molecules database (organic + inorganic) with search and molar-mass computation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name="Silverstarlab"}]
+
+[project.scripts]
+polyatomicdb = "polyatomicdb.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+polyatomicdb = ["data/*.sqlite"]
